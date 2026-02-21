@@ -1,0 +1,22 @@
+﻿sheet,header_row,test_cases_count,sections_count,tester_columns_count,testers,max_rows,max_cols,meta_date,meta_env,meta_project
+"""Акции"", ""Бренды""",7,61,2,0,,203,5,__.04.2025,"Win 10 Pro, Chrome 135",fitomarket.ru
+Critical 12.11.2024,8,148,13,8,@seo_alex Win 10 Pro Chrome 130; @elenasamuilova Win. 11 pro Chrome 130; @VashLennie Win 10 Pro Chrome 130; @Andrei_Kud Win 10 Chrome 130; @DzianisBrest Windows 11 pro Chrome 130; @genrihberezin Win 10 Home Edge 130; @ksyusha_1 Win 10 Pro Chrome 130; @losieva_kate Chrome 130 MacOS Ventura 13.6,1073,27,,,fitomarket.ru
+Critical 12.11.2025,1,171,13,0,,1088,17,,,
+Critical 17.04.2025,8,148,13,12,"@seo_alex Win 10 Pro Chrome 130; @elenasamuilova Win. 11 pro Chrome 130; @VashLennie Win 10 Pro Chrome 130; @Andrei_Kud Win 10 Chrome 130; @DzianisBrest Windows 11 pro Chrome 130; @genrihberezin Win 10 Home Edge 130; @ksyusha_1 Win 10 Pro Chrome 130; @losieva_kate Chrome 130 MacOS Ventura 13.6; @julia_borisevich Win 10 Pro, Chrome 135; @Lilly_A_a Win 11, Chrome 135; @Mai_unni, Win 10 Pro, Chrome 135; @VladislaviusR Win 11, Chrome 135",1073,26,,,fitomarket.ru
+Critical_Авторизация+ЛК,8,51,4,0,,104,8,,,fitomarket.ru
+Critical_Главная,8,10,0,0,,91,8,,,fitomarket.ru
+Critical_Каталог+Карточка товар,8,32,2,0,,108,8,,,fitomarket.ru
+Critical_Корзина+Оформление зак,8,38,2,0,,114,8,,,fitomarket.ru
+Critical_Хедер,8,13,0,0,,101,8,,,fitomarket.ru
+Regression,8,0,0,0,,93,4,,,
+Smoke,8,40,5,10,@seo_alex; @elenasamuilova; @khisameeva_dinara Safari 17.5.1; @vkkhm; @VashLennie; @RozbergMari; @NNikola01; @DzianisBrest; @ksyusha_1; @swyks,107,15,,"Windows 10Pro, Chrome 127, iOS Safari 17.5.1","Эвалар, Fitomarket"
+Smoke mobile web 24.12.2024,8,62,13,10,@seo_alex; @elenasamuilova; @khisameeva_dinara Safari 17.5.1; @vkkhm; @VashLennie; @RozbergMari; @NNikola01; @DzianisBrest; @ksyusha_1; @swyks,107,17,,,"Эвалар, Fitomarket mobile"
+Smoke web 12.11.2024,8,47,5,10,@seo_alex; @elenasamuilova; @khisameeva_dinara Safari 17.5.1; @vkkhm; @VashLennie; @RozbergMari; @NNikola01; @DzianisBrest; @ksyusha_1; @swyks,107,15,,"Windows 10Pro, Chrome 127, iOS Safari 17.5.1","Эвалар, Fitomarket"
+Главная,8,244,14,0,,963,18,03.12.2024,Win 10 Edge 131,fitomarket.ru
+Избранное,7,18,2,0,,28,4,10.04.2025,"Win 11 Pro, Chrome 135",fitomarket.ru
+Каталог,8,291,6,0,,339,14,__.04.2025,"Win 10 Pro, Chrome 135",fitomarket.ru
+Корзина,7,21,2,0,,1007,10,04.04.2025,"Win 10, Chrome 135",https://fitomarket.ru/personal/cart/
+Личный кабинет,7,49,3,0,,1019,10,09.04.2025,"Win 11 Home, Chrome 135",fitomarket.ru
+Регистрацияавторизация,7,16,2,0,,26,4,03.12.2024,Win 10 Edge 131,fitomarket.ru
+Сравнение товаров,7,25,1,0,,33,4,04.04.2025,"Win 11 Home, Chrome 135",fitomarket.ru
+Страница товара,8,111,1,0,,912,10,18.04.2025,"Win 10 Pro, Chrome 135",fitomarket.ru
